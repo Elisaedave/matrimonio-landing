@@ -3,7 +3,7 @@ window.CONFIG = {
   // Indirizzo del web app di Apps Script che scrive sul foglio Google (vedi apps-script/README.md).
   rsvpEndpoint: "",
   // Pagina dell'agenzia viaggi per la luna di miele. Vuoto = bottone ancora spento.
-  agenziaUrl: "",
+  agenziaUrl: "https://www.malabarviaggi.com/liste/wedding-list",
   // Album condiviso per le foto degli ospiti (Google Foto, Drive...). Vuoto = sezione nascosta.
   albumUrl: "",
   // L'album compare dal giorno delle nozze (anteprima: aggiungere ?album all'indirizzo).
@@ -11,9 +11,9 @@ window.CONFIG = {
 
   luoghi: {
     chiesa: {
-      nome: "Chiesa di Santa Maria Assunta",
+      nome: "Chiesa Beata Vergine Assunta",
       indirizzo: "Via Nobili Calvi, 2, Montesolaro (CO)",
-      ricerca: "Chiesa di Santa Maria Assunta, Via Nobili Calvi 2, Montesolaro CO",
+      ricerca: "Chiesa Beata Vergine Assunta, Via Nobili Calvi 2, Montesolaro CO",
     },
     villa: {
       nome: "Villa Mattioli",

@@ -106,15 +106,17 @@
   ].join("\r\n");
   $("#cal-ics").href = "data:text/calendar;charset=utf-8," + q(ics);
 
-  /* ---------- viaggio: agenzia ---------- */
-  var ag = $("#bottone-agenzia");
+  /* ---------- viaggio: lista nozze presso l'agenzia ---------- */
   if (C.agenziaUrl) {
-    ag.href = C.agenziaUrl;
-  } else {
-    ag.setAttribute("aria-disabled", "true");
-    ag.removeAttribute("href");
-    $("#nota-agenzia").hidden = false;
+    $("#bottone-agenzia").href = C.agenziaUrl;
+    $("#link-agenzia").href = C.agenziaUrl;
   }
+  $("#copia-chiave").addEventListener("click", function () {
+    var b = this;
+    function fatto() { var t = b.textContent; b.textContent = "Copiata"; setTimeout(function () { b.textContent = t; }, 1800); }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(b.dataset.chiave).then(fatto, fatto);
+    else fatto();
+  });
 
   /* ---------- album (dopo il matrimonio) ---------- */
   var oggi = new Date();

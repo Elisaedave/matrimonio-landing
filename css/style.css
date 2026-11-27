@@ -104,7 +104,7 @@ a { color: inherit; }
 .env { --ap: 0; --su: 0; --cu: 0; }
 .env {
   position: relative; width: var(--w); height: calc(var(--w) * .68);
-  margin-top: calc(var(--w) * .8); perspective: 1400px;
+  margin-top: calc(var(--w) * .86); perspective: 1400px;
 }
 
 .env__retro, .env__fronte-forma, .env__aletta {
@@ -128,12 +128,12 @@ a { color: inherit; }
 .env.oltre .env__aletta { z-index: 1; background-color: #e4d1c1; }
 
 /* La guida ritaglia tutto ciò che scende sotto il bordo della busta, ma lascia uscire la lettera verso l'alto. */
-.env__guida { position: absolute; left: 0; right: 0; top: calc(var(--w) * -.95); height: calc(var(--w) * 1.63); overflow: hidden; z-index: 2; pointer-events: none; }
+.env__guida { position: absolute; left: 0; right: 0; top: calc(var(--w) * -1.05); height: calc(var(--w) * 1.73); overflow: hidden; z-index: 2; pointer-events: none; }
 .env__lettera {
-  position: absolute; left: 6%; right: 6%; top: calc(var(--w) * .984); height: calc(var(--w) * .8);
+  position: absolute; left: 6%; right: 6%; top: calc(var(--w) * 1.084); height: calc(var(--w) * .86);
   background: #fffdf9; border-radius: 2px; box-shadow: 0 6px 18px -8px rgba(110, 70, 60, .35);
-  transform: translateY(calc(var(--w) * -.72 * var(--su)));
-  font-size: calc(var(--w) * .047); line-height: 1.5;
+  transform: translateY(calc(var(--w) * -.78 * var(--su)));
+  font-size: calc(var(--w) * .042); line-height: 1.5;
 }
 .env__testo { padding: 9% 9% 0; text-align: center; color: var(--testo); }
 .env__testo p + p { margin-top: .9em; }
@@ -276,9 +276,13 @@ body.aperto .tag__calla { animation: cresce 1.6s cubic-bezier(.2,.8,.2,1) .9s fo
 .tappe small { color: var(--testo-2); font-size: .82rem; }
 .viaggio__replay { text-align: center; margin-top: 1.2rem; font-size: .9rem; }
 
-.regalo { margin: 4rem auto 0; max-width: 26rem; text-align: center; padding-top: 2.4rem; border-top: 1px solid var(--linea); }
-.regalo p:first-child { margin-bottom: 1.2rem; }
-.regalo__nota { margin-top: .8rem; font-size: .9rem; color: var(--testo-2); font-style: italic; }
+.regalo { margin: 4rem auto 0; max-width: 30rem; text-align: center; padding-top: 2.6rem; border-top: 1px solid var(--linea); }
+.regalo__logo { width: 9.5rem; margin: 0 auto 1.6rem; }
+.regalo__testo { color: var(--testo); line-height: 1.7; }
+.regalo__testo + .regalo__testo { margin-top: 1.1rem; }
+.regalo__agenzia { margin-top: 2.2rem; font-size: 2.1rem; color: var(--rosa-profondo); }
+.regalo__dati { margin: .6rem 0 1.8rem; font-size: .95rem; color: var(--testo-2); line-height: 1.9; word-break: break-word; }
+.regalo__dati strong { font-weight: 400; color: var(--testo); letter-spacing: .04em; }
 
 /* ---------- 6 · rsvp ---------- */
 .striscia { display: flex; justify-content: center; gap: .6rem; margin: 2.6rem auto 2.2rem; padding: 0 .5rem; max-width: 34rem; }
