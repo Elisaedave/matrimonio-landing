@@ -176,7 +176,8 @@ function preparaRiepilogo_(ss) {
     var cella = s.getRange(riga, col, 2, 2);
     cella.setBackground(C.bianco).setBorder(true, true, true, true, false, false, C.linea, SpreadsheetApp.BorderStyle.SOLID);
     s.getRange(riga, col).setValue(c[0]).setFontSize(10).setFontColor(C.testo2);
-    s.getRange(riga, col + 1, 2, 1).merge().setFormula(F(c[1])).setFontFamily("Playfair Display").setFontSize(24).setFontColor(C.rosaProfondo).setHorizontalAlignment("center");
+    var valore = s.getRange(riga, col + 1, 2, 1).merge().setFormula(F(c[1])).setFontFamily("Playfair Display").setFontSize(24).setFontColor(C.rosaProfondo).setHorizontalAlignment("center");
+    if (c[0] === "Ultimo invio") valore.setNumberFormat("dd/mm/yyyy hh:mm").setFontSize(13);
     s.getRange(riga, col, 2, 1).merge().setValue(c[0]).setFontSize(10).setFontColor(C.testo2).setWrap(true);
     s.setRowHeight(riga, 26); s.setRowHeight(riga + 1, 26); s.setRowHeight(riga + 2, 14);
   });

@@ -1,7 +1,7 @@
 // Indirizzi e interruttori del sito: si cambiano solo qui.
 window.CONFIG = {
   // Indirizzo del web app di Apps Script che scrive sul foglio Google (vedi apps-script/README.md).
-  rsvpEndpoint: "",
+  rsvpEndpoint: "https://script.google.com/macros/s/AKfycbwVLNmzNpJQZG9fRJjL_dT76gk5w1g5xCkGnTjhBUC-wgGmmjGXuUmhNYuJ1cUlLl6N-Q/exec",
   // Pagina dell'agenzia viaggi per la luna di miele. Vuoto = bottone ancora spento.
   agenziaUrl: "https://www.malabarviaggi.com/liste/wedding-list",
   // Album condiviso per le foto degli ospiti (Google Foto, Drive...). Vuoto = sezione nascosta.
